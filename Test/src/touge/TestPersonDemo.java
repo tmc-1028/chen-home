@@ -1,0 +1,49 @@
+package touge;
+
+public class TestPersonDemo {
+    public static void main(String[] args) {
+        /********* begin *********/
+        // 声明并实例化一Person对象p
+        Person p=new Person();
+
+        // 给p中的属性赋值
+        p.setAge(18);
+        p.setName("张三");
+
+
+        // 调用Person类中的talk()方法
+        p.talk();
+
+        /********* end *********/
+
+    }
+}
+class Person {
+    /********* begin *********/
+    private String name;
+    private int age;
+
+    public int getAge() {
+        return age;
+    }
+
+    public void setAge(int age) {
+        this.age = age;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public void talk()
+    {
+        System.out.println("我的名字是："+name+"，今年："+age+"岁");
+
+    }
+
+    /********* end *********/
+}
